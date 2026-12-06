@@ -1,0 +1,1 @@
+"""DailyPulse backend application package."""
