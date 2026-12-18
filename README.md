@@ -2,6 +2,7 @@
 
 **An AI-assisted daily planner: add a task, get it broken into concrete subtasks, and end the day with a standup and productivity insights written for you.**
 
+[![CI](https://github.com/koolgokul22/daily-pulse/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/koolgokul22/daily-pulse/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
