@@ -273,7 +273,7 @@ CORS: allow the origins in `CORS_ORIGINS` (default `http://localhost:5173`), all
 3. Do not add features, endpoints, fields or dependencies that are not in this file.
 4. Never commit or print real secrets. `.env` stays gitignored.
 5. Keep functions small and typed. Add a docstring only where the "why" isn't obvious.
-6. **Keep `docs/developer-guide.md` current.** Any change to application code (`backend/`, `frontend/` once built, or `.claude/hooks/`) must update the matching section of the guide in the same change. Add new modules, endpoints, settings, dependencies and tests to it. The guide is internal: do not publish it or turn it into an artifact.
+6. **Keep `docs/developer-guide.md` current.** Any change to application code (`backend/`, `frontend/` once built, or `.claude/hooks/`) must update the matching section of the guide in the same change. Add new modules, endpoints, settings, dependencies and tests to it. Do not turn it into an artifact.
 
 ## Definition of done (backend)
 

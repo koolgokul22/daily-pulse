@@ -1,6 +1,6 @@
 # DailyPulse Developer Guide
 
-> **INTERNAL. Do not publish.** This document is for developers working on this repository.
+> This guide is for developers working on this repository.
 >
 > **Keep this document current.** Any change to application code (`backend/`, `frontend/`, or the Claude Code hooks in `.claude/`) must update the matching section here in the same change. See the rule in `.claude/CLAUDE.md`.
 
@@ -65,7 +65,7 @@ Daily Pulse/                          repository root
 │       └── format_python.py          hook script: runs black on edited .py files
 ├── .gitignore                        ignores .env and .env.* (not .env.example), caches, node_modules, .venv, backend/data/*.json and *.bak
 ├── docs/
-│   └── developer-guide.md            this document (internal)
+│   └── developer-guide.md            this document
 ├── backend/
 │   ├── main.py                       FastAPI app: lifespan, CORS, error handlers, router wiring
 │   ├── requirements.txt              pinned dependencies (runtime and dev)
